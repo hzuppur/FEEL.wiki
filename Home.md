@@ -28,6 +28,7 @@ We plan to build a mobile application using kotlin. User data will be stored loc
 13.	As an user, I would like to see my past entries.
 14.	As an enduser, I would like to have a helpline in case of emeregency.
 15.     As an user, I want my data to be stored on my own phone.
+16.     As the doctor, I want the coloring to be warm and neutral so that users will feel comfortable
 
 
 ## Non-functional requirements
@@ -37,5 +38,14 @@ We plan to build a mobile application using kotlin. User data will be stored loc
 4.	As an user, I want my notes to be ordered by date and time.
 5.	As an user, I want to select feelings based on a list where emotions are shown.
 6.      As the owner, I want the app to use SQLite to store data on the phone.
+7.      As a doctor I want the colors to have a gradient with and orange undertone.
+
+## Project plan
+
+### Team:
+* Front-end: Alvar Antson
+* Back-end: Tõnis Hendrik Hlebknikov
+* Front-end and back-end support/Analyst: Hain Zuppur
+* Front-end and back-end support/Analyst: Siim Anderson
 
 
