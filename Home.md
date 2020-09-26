@@ -48,4 +48,6 @@ We plan to build a mobile application using kotlin. User data will be stored loc
 * Front-end and back-end support/Analyst: Hain Zuppur
 * Front-end and back-end support/Analyst: Siim Anderson
 
-
+### Communications:
+* All communications with the client are done via email and in face-to-face meetings, which are done on a weekly basis.
+* Team communicates via facebook and in team meetings weekly.
