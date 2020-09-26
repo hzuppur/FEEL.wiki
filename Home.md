@@ -21,10 +21,13 @@ We plan to build a mobile application using kotlin. User data will be stored loc
 6.	As an user, I would like to have an option to select feelings.
 7.	As a patient, I would like to have a set of predetermined exercises to compliment my emotions.
 8.	As an user, I would to like have audiofiles that will help me understand my feelings better.
-9.	As an user, I would to like to read texts that will help me understand my feelings better.
-10.	As an user, I would like a chart to see how many times I have used different exercises.
-11.	As an user, I would like to see my past entries.
-12.	As an enduser, I would like to have a helpline in case of emeregency.
+9.      As an enduser, I want the audio script be shown when listening.
+10.	As an user, I would to like to read texts that will help me understand my feelings better.
+11.	As an user, I would like a chart to see how many times I have used different exercises.
+12.	As an user, I would like to see my past entries.
+13.	As an enduser, I would like to have a helpline in case of emeregency.
+14.     As an user, I want my data to be stored on my own phone.
+
 
 ## Non-functional requirements
 1.	As an user, I would like my past used exercise chart to have numbrical values based on months.
@@ -32,5 +35,6 @@ We plan to build a mobile application using kotlin. User data will be stored loc
 3.	As the user, I want the app size to be less than 50MB to avoid massive memory needs.
 4.	As an user, I want my notes to be ordered by date and time.
 5.	As an user, I want to select feelings based on a list where emotions are shown.
+6.      As the owner, I want the app to use SQLite to store data on the phone.
 
 
