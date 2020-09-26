@@ -11,3 +11,26 @@ disorders, but it can be used as a tool complementing psychotherapy.
 
 ## What technologies
 We plan to build a mobile application using kotlin. User data will be stored localy on users phone, because we are dealing with sensitive information.
+
+## Functional reqiurements
+1.      As an end user, I want to be able to write down what triggered my emotions. 
+2.	As a doctor, I want my patients to pinpoint where they are feeling an emotion in their body.
+3.	As a patient I want to scale the intensity of my feelings.
+4.	As an end user, I want to have a slider to show my emotion.
+5.      As a patient, I want to have the option of either getting to know my emotion better or to just feel better.
+6.	As an user, I would like to have an option to select feelings.
+7.	As a patient, I would like to have a set of predetermined exercises to compliment my emotions.
+8.	As an user, I would to like have audiofiles that will help me understand my feelings better.
+9.	As an user, I would to like to read texts that will help me understand my feelings better.
+10.	As an user, I would like a chart to see how many times I have used different exercises.
+11.	As an user, I would like to see my past entries.
+12.	As an enduser, I would like to have a helpline in case of emeregency.
+
+## Non-functional requirements
+1.	As an user, I would like my past used exercise chart to have numbrical values based on months.
+2.	As a doctor, I want the intensity slider to start from 0 and end with 100, to better understand their emotion.
+3.	As the user, I want the app size to be less than 50MB to avoid massive memory needs.
+4.	As an user, I want my notes to be ordered by date and time.
+5.	As an user, I want to select feelings based on a list where emotions are shown.
+
+
