@@ -43,11 +43,27 @@ We plan to build a mobile application using kotlin. User data will be stored loc
 ## Project plan
 
 ### Team:
+
 * Front-end: Alvar Antson
 * Back-end: Tõnis Hendrik Hlebknikov
 * Front-end and back-end support/Analyst: Hain Zuppur
 * Front-end and back-end support/Analyst: Siim Anderson
 
 ### Communications:
+
 * All communications with the client are done via email and in face-to-face meetings, which are done on a weekly basis.
+
 * Team communicates via facebook and in team meetings weekly.
+
+### Work process:
+
+* Our team has weekly meetings with the customer, usually face-to-face as it is much easier to get the customers opinion, however due to the current circumstances communication via internet is also an option that is strongly considered. During the first meeting the plan is to get a broad scope of the app, who is it for, what is it going look like and how it is intended to function. After that we can show weekly updates and get her feedback.
+
+* Our team has their roles, so based on that we will start developing our project, but noting is set in stone, so should somebody get stuck somewhere the team is there to help. 
+
+* We will have a test suite in place so that after new functions been added or changes have been made in the code, then the app doesn't throw errors or crash.
+
+### Scope:
+
+**List of tasks based on iterations.**
+* **1st iteration**
