@@ -1,6 +1,6 @@
 # Welcome to the FEEL wiki!
 
-## Why and for whom? 
+## Project vision
 This app/program introduces some basic self‐help techniques to increase emotional awareness and 
 acceptance , and a structure for choosing right technique for current moment. Techniques are derived 
 from mindfulness and acceptance‐based methods in psychotherapy.
