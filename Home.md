@@ -28,7 +28,7 @@ We plan to build a mobile application using kotlin. User data will be stored loc
 13. As an user, I would like to see my past entries.
 14. As an enduser, I would like to have a helpline in case of emeregency.
 15. As an user, I want my data to be stored on my own phone.
-16. As the doctor, I want the coloring to be warm and neutral so that users will feel comfortable
+16. As the doctor, I want the coloring to be warm and neutral with a tone of green so that users will feel comfortable
 
 
 ## Non-functional requirements
