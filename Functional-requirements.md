@@ -1,1 +1,16 @@
-1. 
+1. As the owner, I want the app be made for android users.
+2. As an end user, I want to be able to write down what triggered my emotions.
+3. As a doctor, I want my patients to pinpoint where they are feeling an emotion in their body.
+4. As a patient I want to scale the intensity of my feelings.
+5. As an end user, I want to have a slider to show my emotion.
+6. As a patient, I want to have the option of either getting to know my emotion better or to just feel better.
+7. As an user, I would like to have an option to select feelings.
+8. As a patient, I would like to have a set of predetermined exercises to compliment my emotions.
+9. As an user, I would to like have audiofiles that will help me understand my feelings better.
+10. As an enduser, I want the audio script be shown when listening.
+11. As an user, I would to like to read texts that will help me understand my feelings better.
+12. As an user, I would like a chart to see how many times I have used different exercises.
+13. As an user, I would like to see my past entries.
+14. As an enduser, I would like to have a helpline in case of emeregency.
+15. As an user, I want my data to be stored on my own phone.
+16. As the doctor, I want the coloring to be warm and neutral with a tone of green so that users will feel comfortable
