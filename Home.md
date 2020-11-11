@@ -46,5 +46,16 @@ We plan to build a mobile application using kotlin. User data will be stored loc
 4. Initialize project workspace
 
 * **2nd iteration**
-1. Define 2 user cases.
-2. Implement user cases.
+1. Basic functionality in place
+3. Coloring done.
+4. Alpha release
+
+* **3rd iteration**
+1. Beta testing(Unit and system tests)
+2. Wheel of emotions
+3. Can select date
+4. Can write emotions
+5. Scale the intensity of feelings and emotions
+6. Can pinpoint on body where they are feeling it
+7. Exercises page
+8. Beta release
