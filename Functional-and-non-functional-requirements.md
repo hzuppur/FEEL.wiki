@@ -18,3 +18,11 @@
 16. As the doctor, I want the coloring to be warm and neutral with a tone of green so that users will feel comfortable
 
 # Non-functional requirements
+
+1. As an user, I would like my past used exercise chart to have numbrical values based on months.
+2. As a doctor, I want the intensity slider to start from 0 and end with 100, to better understand their emotion.
+3. As the user, I want the app size to be less than 50MB to avoid massive memory needs.
+4. As an user, I want my notes to be ordered by date and time.
+5. As an user, I want to select feelings based on a list where emotions are shown.
+6. As the owner, I want the app to use SQLite to store data on the phone.
+7. As a doctor I want the colors to have a gradient with and orange undertone.
