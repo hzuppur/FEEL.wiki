@@ -14,14 +14,21 @@
 
 [7. As an user, I would like to have an option to select feelings.](https://github.com/hzuppur/FEEL/issues/7)
 
-8. As a patient, I would like to have a set of predetermined exercises to compliment my emotions.
-9. As an user, I would to like have audiofiles that will help me understand my feelings better.
-10. As an enduser, I want the audio script be shown when listening.
-11. As an user, I would to like to read texts that will help me understand my feelings better.
-12. As an user, I would like a chart to see how many times I have used different exercises.
-13. As an user, I would like to see my past entries.
-14. As an enduser, I would like to have a helpline in case of emeregency.
-15. As an user, I want my data to be stored on my own phone.
+[8. As a patient, I would like to have a set of predetermined exercises to compliment my emotions.](https://github.com/hzuppur/FEEL/issues/8)
+
+[9. As an user, I would to like have audiofiles that will help me understand my feelings better.](https://github.com/hzuppur/FEEL/issues/9)
+
+[10. As an enduser, I want the audio script be shown when listening.](https://github.com/hzuppur/FEEL/issues/10)
+
+[11. As an user, I would to like to read texts that will help me understand my feelings better.](https://github.com/hzuppur/FEEL/issues/11)
+
+[12. As an user, I would like a chart to see how many times I have used different exercises.](https://github.com/hzuppur/FEEL/issues/12)
+
+[13. As an user, I would like to see my past entries.](https://github.com/hzuppur/FEEL/issues/13)
+
+[14. As an enduser, I would like to have a helpline in case of emeregency.](https://github.com/hzuppur/FEEL/issues/14)
+
+[15. As an user, I want my data to be stored on my own phone.](https://github.com/hzuppur/FEEL/issues/15)
 
 [16. As the doctor, I want the coloring to be warm and neutral with a tone of green so that users will feel comfortable](https://github.com/hzuppur/FEEL/issues/16)
 
