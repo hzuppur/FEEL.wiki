@@ -49,6 +49,7 @@ We plan to build a mobile application using kotlin. User data will be stored loc
 1. Basic functionality in place
 3. Coloring done.
 4. Alpha release
+[Basic functionality](https://github.com/hzuppur/FEEL/milestone/1)
 
 * **3rd iteration**
 1. Beta testing(Unit and system tests)
