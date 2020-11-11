@@ -45,12 +45,14 @@ We plan to build a mobile application using kotlin. User data will be stored loc
 3. Project documentation ready.
 4. Initialize project workspace
 
+[1st iteration](https://github.com/hzuppur/FEEL/milestone/3)
+
 * **2nd iteration**
 1. Basic functionality in place
 3. Coloring done.
 4. Alpha release
 
-[Basic functionality](https://github.com/hzuppur/FEEL/milestone/1)
+[2nd iteration](https://github.com/hzuppur/FEEL/milestone/1)
 
 * **3rd iteration**
 1. Beta testing(Unit and system tests)
@@ -59,3 +61,15 @@ We plan to build a mobile application using kotlin. User data will be stored loc
 4. Can pinpoint on body where they are feeling it
 5. Exercises page
 6. Beta release
+
+[3rd iteration](https://github.com/hzuppur/FEEL/milestone/2)
+
+* **4th iteration**
+1. Database in place
+2. Audiofiles recorded
+3. Exercises uploaded
+4. Helpline option
+5. Can see past entries
+6. Graphical represantion of exercises in place
+
+[4th iteration](https://github.com/hzuppur/FEEL/milestone/4)
