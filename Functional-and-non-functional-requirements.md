@@ -41,4 +41,4 @@
 4. As an user, I want my notes to be ordered by date and time.
 5. As an user, I want to select feelings based on a list where emotions are shown.
 6. As the owner, I want the app to use SQLite to store data on the phone.
-7. As a doctor I want the colors to have a gradient with and orange undertone.
+7. As a doctor I want the colors to have a gradient with an orange undertone.[UPDATE: green and blue gradient]
