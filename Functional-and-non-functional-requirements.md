@@ -1,11 +1,17 @@
 # Functional requirements
 
 [1. As the owner, I want the app be made for android users.](https://github.com/hzuppur/FEEL/issues/1)
+
 [2. As an end user, I want to be able to write down what triggered my emotions.](https://github.com/hzuppur/FEEL/issues/2)
+
 [3. As a doctor, I want my patients to pinpoint where they are feeling an emotion in their body.](https://github.com/hzuppur/FEEL/issues/3)
+
 [4. As a patient I want to scale the intensity of my feelings.](https://github.com/hzuppur/FEEL/issues/4)
+
 [5. As an end user, I want to have a slider to show my emotion.](https://github.com/hzuppur/FEEL/issues/5)
+
 [6. As a patient, I want to have the option of either getting to know my emotion better or to just feel better.](https://github.com/hzuppur/FEEL/issues/6)
+
 [7. As an user, I would like to have an option to select feelings.](https://github.com/hzuppur/FEEL/issues/7)
 
 8. As a patient, I would like to have a set of predetermined exercises to compliment my emotions.
@@ -16,6 +22,7 @@
 13. As an user, I would like to see my past entries.
 14. As an enduser, I would like to have a helpline in case of emeregency.
 15. As an user, I want my data to be stored on my own phone.
+
 [16. As the doctor, I want the coloring to be warm and neutral with a tone of green so that users will feel comfortable](https://github.com/hzuppur/FEEL/issues/16)
 
 
