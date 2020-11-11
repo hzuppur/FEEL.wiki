@@ -54,8 +54,6 @@ We plan to build a mobile application using kotlin. User data will be stored loc
 1. Beta testing(Unit and system tests)
 2. Wheel of emotions
 3. Can select date
-4. Can write emotions
-5. Scale the intensity of feelings and emotions
-6. Can pinpoint on body where they are feeling it
-7. Exercises page
-8. Beta release
+4. Can pinpoint on body where they are feeling it
+5. Exercises page
+6. Beta release
