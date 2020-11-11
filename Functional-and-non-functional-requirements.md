@@ -1,3 +1,5 @@
+# Functional requirements
+
 1. As the owner, I want the app be made for android users.
 2. As an end user, I want to be able to write down what triggered my emotions.
 3. As a doctor, I want my patients to pinpoint where they are feeling an emotion in their body.
@@ -14,3 +16,5 @@
 14. As an enduser, I would like to have a helpline in case of emeregency.
 15. As an user, I want my data to be stored on my own phone.
 16. As the doctor, I want the coloring to be warm and neutral with a tone of green so that users will feel comfortable
+
+# Non-functional requirements
