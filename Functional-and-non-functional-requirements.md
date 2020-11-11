@@ -1,6 +1,7 @@
 # Functional requirements
 
-1. As the owner, I want the app be made for android users.
+[1. As the owner, I want the app be made for android users.](https://github.com/hzuppur/FEEL/issues/1)
+
 2. As an end user, I want to be able to write down what triggered my emotions.
 3. As a doctor, I want my patients to pinpoint where they are feeling an emotion in their body.
 4. As a patient I want to scale the intensity of my feelings.
