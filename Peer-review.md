@@ -30,4 +30,4 @@
 * Comments
 I noticed you have two Settings options. Don't think both of them are necessary.
 
-![Sidebar](https://drive.google.com/file/d/10XGFm8556SJ4N3FitV2Q_oQt82Fjc-rx/view?usp=sharing)
+![Sidebar](https://i.imgur.com/Kabr9Hy.jpg?1) ![Settings](https://i.imgur.com/hCqkXT6.png?2)
