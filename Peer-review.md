@@ -9,28 +9,25 @@
 * Although it is an Android app, there was a problem with getting it to work. Android Studio did not recognize it as a Gradle project. This error was prompted because when directly cloning from the repo the root folder is then "tarkvaraprojekt" and if you open it with Android Studio it doesn't work. However the actual root folder is "SuccessGame" where the project is located. So this caused an issue. 
 
 ## Code review
-* In the class Task there is a variable taskIsDone, which is a String and the comment says true or false. This implies that it can be Boolean type.
-* Class FireStoreUtil: 
-  1. Function updateUser has unnecessary comments. They are being utilized in the next function.
-  2. A lot of the comments are unnecessary as your code is pretty self explanatory. The exception could be made where there are comments like 
-`\\enum of: member, mod, admin`.
-  3. Why is removeSelfFromGroup commented out? This is the part where a comment helps or just delete the function as a whole.
-  4. Function getLevel is empty.
-* Class BuddyFragment:
-  1. ViewModelProviders is deprecated.
-  2. Unused import android.widget.TextView
-* Class ProfileFragment:
-  1. Unused function newInstance
-  2. Again, deprecated code in ViewModelProviders
-* Class SettingsFragment:
-  1. Same as with ProfileFragment
-* Class TaskDetailsActivity:
-  1. Line 29, var task is never used. -> `var task = getTask(id)`
-* Class TaskFragment:
-  1. Unused imports.
-  2. Line 138, unused val days.
-  3. Function makeWeeklyView on line 256: variables tasksPrimary, tasksAdditional and tasks are never used as they are commented out in the loop.
-* Class TeamFragment:
-  1. Unused import.
+* Class Task line 10: var taskIsDone is a string and the comment says true or false. Shouldn't this be a boolean?
+* A lot of the comments in your project are unnecessary as your code is pretty self explanatory. The exception could be made where there are comments like `\\enum of: member, mod, admin` as this might give insight that a first time reader might not know.
+* A lot of unused imports in your classes.
+* There are also commented out code sections but no explanation as to why.(example: class TasksFragment line 265-267)
+* Deprecated versions of code have been used.(example: class TeamFragment line 23: ViewModelProviders is deprecated).
+* Class FireStoreUtil
+  1. Why is removeSelfFromGroup commented out? This is the part where a comment helps or just delete the function as a whole.
+  2. Function getLevel is empty.
 * Class FireStoreUtilTest:
-  1. The testCreateTask fails with a message -> `The boolean literal does not conform to the expected type String`
+  1. The testCreateTask fails with a message -> `The boolean literal does not conform to the expected type String`. This is because the var TaskIsDone is a string as was pointed out before.
+
+## Acceptance test
+1. You can create an account to login. Noticed that if you try to create one without a password, it crashes.
+2. Tried to Google login, but it crashed after authentication. However, I got an e-mail saying that somebody tried to login from somewhere.
+3. Tried to Facebook log in aswell, but it crashed straight away.
+4. User can create tasks. The tasks however only appeared on Monday and Tuesday. Can mark them Done and Undone.
+5. The Buddy, Settings, Profile and Team views are all empty. It was explained however that their design had to be changed so all of the back-end functionality is there. So based on that currently you cannot create a team aswell.
+
+* Comments
+I noticed you have two Settings options. Don't think both of them are necessary.
+
+![Sidebar](https://drive.google.com/file/d/10XGFm8556SJ4N3FitV2Q_oQt82Fjc-rx/view?usp=sharing)
