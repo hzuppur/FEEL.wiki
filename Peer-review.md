@@ -12,11 +12,10 @@
 * Class Task line 10: var taskIsDone is a string and the comment says true or false. Shouldn't this be a boolean?
 * A lot of the comments in your project are unnecessary as your code is pretty self explanatory. The exception could be made where there are comments like `\\enum of: member, mod, admin` as this might give insight that a first time reader might not know.
 * A lot of unused imports in your classes.
-* There are also commented out code sections but no explanation as to why.(example: class TasksFragment line 265-267)
+* There are also commented out code sections but no explanation as to why.(example: class TasksFragment line 265-267 or class FireStoreUtil line 471 function removeSelfGroup is commented out)
 * Deprecated versions of code have been used.(example: class TeamFragment line 23: ViewModelProviders is deprecated).
 * Class FireStoreUtil
-  1. Why is removeSelfFromGroup commented out? This is the part where a comment helps or just delete the function as a whole.
-  2. Function getLevel is empty.
+  1. Function getLevel is empty.
 * Class FireStoreUtilTest:
   1. The testCreateTask fails with a message -> `The boolean literal does not conform to the expected type String`. This is because the var TaskIsDone is a string as was pointed out before.
 
