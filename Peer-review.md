@@ -27,7 +27,7 @@
 4. User can create tasks. The tasks however only appeared on Monday and Tuesday. Can mark them Done and Undone.
 5. The Buddy, Settings, Profile and Team views are all empty. It was explained however that their design had to be changed so all of the back-end functionality is there. So based on that currently you cannot create a team aswell.
 
-* Comments
-I noticed you have two Settings options. Don't think both of them are necessary.
+## Comments
+* I noticed you have two Settings options. Don't think both of them are necessary.
 
 ![Sidebar](https://i.imgur.com/Kabr9Hy.jpg?2) ![Settings](https://i.imgur.com/hCqkXT6.png?3)
