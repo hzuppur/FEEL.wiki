@@ -20,11 +20,11 @@
   1. The testCreateTask fails with a message -> `The boolean literal does not conform to the expected type String`. This is because the var TaskIsDone is a string as was pointed out before.
 
 ## Acceptance test
-1. You can create an account to login. Noticed that if you try to create one without a password, it crashes.
-2. Tried to Google login, but it crashed after authentication. However, I got an e-mail saying that somebody tried to login from somewhere.
+1. You can create an account to log in. Noticed that if you try to create one without a password, it crashes.
+2. Tried to Google login, but it crashed after authentication. However, I got an e-mail saying that somebody tried to log in from somewhere.
 3. Tried to Facebook log in aswell, but it crashed straight away.
 4. User can create tasks. The tasks however only appeared on Monday and Tuesday. Can mark them Done and Undone.
-5. The Buddy, Settings, Profile and Team views are all empty. It was explained however that their design had to be changed so all of the back-end functionality is there. So based on that currently you cannot create a team aswell.
+5. The Buddy, Settings, Profile and Team views are all empty. It was explained however that their design had to be changed so all of the back-end functionality is there. So based on that currently you cannot create a team as well.
 
 ## Comments
 * I noticed you have two Settings options. Don't think both of them are necessary.
