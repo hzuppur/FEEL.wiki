@@ -6,4 +6,4 @@ The first idea did go through some changes, as it neared completion. For instanc
 
 ***
 
-We made it an Android app, as we thought this could reach the most people. All in all the project went how the customer wanted. There are some things still to be implemented however discussions with the client has been promising on a future partnership. 
+We made it an Android app, as we thought this could reach the most people. All in all the project went how the customer wanted. There are some things still to be implemented however discussions with the client have been promising on a future partnership. 
